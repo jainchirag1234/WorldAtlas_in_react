@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Pune,Maharashtra,india"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "9878543211"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "chiragjain7698@gmail.com"
+  }
+]
